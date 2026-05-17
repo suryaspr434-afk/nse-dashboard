@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/api/analyze",     "destination": "/api/analyze.js" },
+    { "source": "/api/yahoo-quote", "destination": "/api/yahoo-quote.js" },
+    { "source": "/api/yahoo-chart", "destination": "/api/yahoo-chart.js" },
+    { "source": "/((?!api/).*)",    "destination": "/index.html" }
+  ]
+}
